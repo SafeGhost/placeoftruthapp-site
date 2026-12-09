@@ -68,3 +68,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+    import add_csp; add_csp.main()  # security <meta> tags back into every rebuilt page
