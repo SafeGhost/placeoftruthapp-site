@@ -434,4 +434,4 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .store.as{position:relative;opacity:.5;filter:grayscale(1)}
 .store.as:hover,.store.as:focus-visible{transform:none;filter:grayscale(1)}
 .store .tag{position:absolute;right:-6px;top:-9px;padding:3px 8px;border-radius:999px;background:#3b2d1c;border:1px solid #d9b15c;color:#f3d58a;font:700 11px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
-@media (max-width:700px){.hero{height:auto;min-height:100svh;padding-top:104px}}
+@media (max-width:700px){.hero{height:auto;min-height:100svh;padding-top:104px}.hero .eyebrow{text-shadow:0 1px 3px #000,0 0 12px #000,0 0 22px #000}}
