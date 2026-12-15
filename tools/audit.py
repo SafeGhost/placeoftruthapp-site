@@ -31,3 +31,23 @@ for b in bad[:30]: print('BROKEN', b)
 from collections import Counter
 print(Counter(w[1] for w in warn))
 for w in warn[:15]: print('WARN', w)
+
+# Rule (Konstantin, 2026-12-15): the site never offers more than the app.
+# Every dream on the site must exist in the app's dream book, in every language.
+import json as _j
+_APP = os.path.expanduser('~/develop/oracle-apps/android-mac/app-src/app/src/main/assets/content/dreams_{}.json')
+_MIL = os.path.expanduser('~/develop/oracle-apps/prototype-pulse-sistrum/tools/miller/merged.json')
+_miller = {d['id'] for d in _j.load(open(_MIL)) if not d.get('adult')}
+_extra = 0
+for _l in ['en', 'ru', 'es', 'pt', 'de', 'fr', 'it', 'tr', 'ja']:
+    _app = {e['id'] for e in _j.load(open(_APP.format(_l)))['entries']}
+    _base = os.path.join(ROOT, 'dreams' if _l == 'en' else _l + '/dreams')
+    _pages = sum(1 for d in os.listdir(_base) if os.path.isdir(os.path.join(_base, d)))
+    _rows = len(_j.load(open(os.path.join(ROOT, f'assets/data/dreams-{_l}.json'))))
+    _missing_in_app = _miller - _app
+    if _missing_in_app or _pages > len(_app) or _rows > len(_app):
+        _extra += 1
+        print(f'SITE > APP [{_l}]: site pages {_pages}, search rows {_rows}, app dreams {len(_app)}, Miller dreams not in app {len(_missing_in_app)}')
+    elif _pages < len(_app):
+        print(f'site < app [{_l}]: {_pages} pages vs {len(_app)} app dreams — run tools/app_dreams.py')
+print('site vs app dream book:', 'OK' if not _extra else f'{_extra} languages show more than the app')
