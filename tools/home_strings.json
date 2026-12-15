@@ -29,7 +29,7 @@
   "r2_p": "About love, family, work, money, your path or yourself. Ask in silence. The answer comes as an image with a sign, a time and advice, and the priest reads it for you.",
   "r3_alt": "The pharaohs’ dream book",
   "r3_h": "The pharaohs’ dream book",
-  "r3_p": "Two hundred Egyptian dreams, some taken straight from a papyrus written about 1275 BC, and 789 more from the classic dream book of Gustavus Miller. If a dream was bad, do what the Egyptians did: draw a protective sign in sand, so the dream has no power over you.",
+  "r3_p": "Two hundred Egyptian dreams, some taken straight from a papyrus written about 1220 BC, and 789 more from the classic dream book of Gustavus Miller. If a dream was bad, do what the Egyptians did: draw a protective sign in sand, so the dream has no power over you.",
   "r4_alt": "The priests’ calendar of good and bad days",
   "r4_h": "Good and bad days",
   "r4_p": "Every day of the Egyptian year: good, bad or mixed in the morning, at noon and in the evening, and what the papyrus advises.",
@@ -68,7 +68,7 @@
   "foot_dreams": "Dream book",
   "foot_support": "Support",
   "foot_privacy": "Privacy Policy",
-  "foot_note": "A rite for reflection and entertainment. Not a medical device and not a prediction of the future.",
+  "foot_note": "Does not replace the advice of a doctor, lawyer or financial adviser.",
   "foot_langs": "This page in:",
   "s_near": "Nothing for “{q}”. Did you mean:",
   "s_none": "Nothing for “{q}” yet. Dreams people often look up:",
@@ -80,7 +80,10 @@
   "st_msg_as": "The app is in its final testing and will be on the App Store very soon.",
   "st_ok": "Got it",
   "st_tm": "Google Play and the Google Play logo are trademarks of Google LLC. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.",
-  "sub_name": "Egypt Oracle"
+  "sub_name": "Egypt Oracle",
+  "cta_get": "Download free",
+  "free_line": "Free. No account, no ads.",
+  "as_tag": "Soon"
  },
  "ru": {
   "lang_name": "Русский",
@@ -112,7 +115,7 @@
   "r2_p": "О любви, семье, работе, деньгах, пути или о себе. Спроси молча. Ответ придёт картиной со знаком, сроком и советом, а жрец растолкует его для тебя.",
   "r3_alt": "Сонник фараонов",
   "r3_h": "Сонник фараонов",
-  "r3_p": "Двести египетских снов, часть из них взята прямо из папируса, записанного около 1275 года до н. э., и ещё 789 из классического сонника Густавуса Миллера. Если сон был недобрый, сделай как египтяне: начерти песком защитный знак, чтобы сон не имел над тобой силы.",
+  "r3_p": "Двести египетских снов, часть из них взята прямо из папируса, записанного около 1220 года до н. э., и ещё 789 из классического сонника Густавуса Миллера. Если сон был недобрый, сделай как египтяне: начерти песком защитный знак, чтобы сон не имел над тобой силы.",
   "r4_alt": "Календарь жрецов с добрыми и недобрыми днями",
   "r4_h": "Добрые и недобрые дни",
   "r4_p": "Каждый день египетского года: добрый, недобрый или смешанный утром, днём и вечером, и что советует папирус.",
@@ -151,7 +154,7 @@
   "foot_dreams": "Сонник",
   "foot_support": "Поддержка",
   "foot_privacy": "Политика конфиденциальности",
-  "foot_note": "Обряд для размышления и развлечения. Не медицинское средство и не предсказание будущего.",
+  "foot_note": "Не заменяет совета врача, юриста или финансового консультанта.",
   "foot_langs": "Эта страница на других языках:",
   "s_near": "По запросу «{q}» ничего нет. Похожие сны:",
   "s_none": "По запросу «{q}» пока ничего нет. Чаще всего ищут:",
@@ -163,7 +166,10 @@
   "st_msg_as": "Приложение проходит последнее тестирование и скоро выйдет в App Store.",
   "st_ok": "Понятно",
   "st_tm": "Google Play и логотип Google Play — товарные знаки Google LLC. Apple и логотип Apple — товарные знаки Apple Inc., зарегистрированные в США и других странах и регионах. App Store — знак обслуживания Apple Inc.",
-  "sub_name": "Оракул Египта"
+  "sub_name": "Оракул Египта",
+  "cta_get": "Скачать бесплатно",
+  "free_line": "Бесплатно. Без аккаунта и без рекламы.",
+  "as_tag": "Скоро"
  },
  "es": {
   "lang_name": "Español",
@@ -195,7 +201,7 @@
   "r2_p": "Sobre el amor, la familia, el trabajo, el dinero, tu camino o ti mismo. Pregunta en silencio. La respuesta llega como una imagen con un signo, un plazo y un consejo, y el sacerdote la interpreta para ti.",
   "r3_alt": "El libro de los sueños de los faraones",
   "r3_h": "El libro de los sueños de los faraones",
-  "r3_p": "Doscientos sueños egipcios, algunos tomados directamente de un papiro escrito hacia el 1275 a. C., y 789 más del clásico libro de los sueños de Gustavus Miller. Si el sueño fue malo, haz como los egipcios: traza en la arena un signo protector para que el sueño no tenga poder sobre ti.",
+  "r3_p": "Doscientos sueños egipcios, algunos tomados directamente de un papiro escrito hacia el 1220 a. C., y 789 más del clásico libro de los sueños de Gustavus Miller. Si el sueño fue malo, haz como los egipcios: traza en la arena un signo protector para que el sueño no tenga poder sobre ti.",
   "r4_alt": "El calendario de los sacerdotes con días buenos y malos",
   "r4_h": "Días buenos y malos",
   "r4_p": "Cada día del año egipcio: bueno, malo o mixto por la mañana, al mediodía y por la tarde, y lo que aconseja el papiro.",
@@ -234,7 +240,7 @@
   "foot_dreams": "Libro de los sueños",
   "foot_support": "Soporte",
   "foot_privacy": "Política de privacidad",
-  "foot_note": "Un rito para la reflexión y el entretenimiento. No es un dispositivo médico ni una predicción del futuro.",
+  "foot_note": "No sustituye el consejo de un médico, un abogado o un asesor financiero.",
   "foot_langs": "Esta página en:",
   "s_near": "No hay nada para «{q}». ¿Quisiste decir:",
   "s_none": "Todavía no hay nada para «{q}». Los sueños más buscados:",
@@ -246,7 +252,10 @@
   "st_msg_as": "La app está en sus últimas pruebas y muy pronto estará en App Store.",
   "st_ok": "Entendido",
   "st_tm": "Google Play y el logotipo de Google Play son marcas de Google LLC. Apple y el logotipo de Apple son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc.",
-  "sub_name": "Oráculo de Egipto"
+  "sub_name": "Oráculo de Egipto",
+  "cta_get": "Descargar gratis",
+  "free_line": "Gratis. Sin cuenta y sin anuncios.",
+  "as_tag": "Pronto"
  },
  "pt": {
   "lang_name": "Português",
@@ -278,7 +287,7 @@
   "r2_p": "Sobre amor, família, trabalho, dinheiro, seu caminho ou você mesmo. Pergunte em silêncio. A resposta chega como uma imagem com um sinal, um prazo e um conselho, e o sacerdote a interpreta para você.",
   "r3_alt": "O livro dos sonhos dos faraós",
   "r3_h": "O livro dos sonhos dos faraós",
-  "r3_p": "Duzentos sonhos egípcios, alguns tirados diretamente de um papiro escrito por volta de 1275 a.C., e mais 789 do clássico livro dos sonhos de Gustavus Miller. Se o sonho foi ruim, faça como os egípcios: trace na areia um sinal de proteção para que o sonho não tenha poder sobre você.",
+  "r3_p": "Duzentos sonhos egípcios, alguns tirados diretamente de um papiro escrito por volta de 1220 a.C., e mais 789 do clássico livro dos sonhos de Gustavus Miller. Se o sonho foi ruim, faça como os egípcios: trace na areia um sinal de proteção para que o sonho não tenha poder sobre você.",
   "r4_alt": "O calendário dos sacerdotes com dias bons e ruins",
   "r4_h": "Dias bons e ruins",
   "r4_p": "Cada dia do ano egípcio: bom, ruim ou misto pela manhã, ao meio-dia e à noite, e o que o papiro aconselha.",
@@ -317,7 +326,7 @@
   "foot_dreams": "Livro dos sonhos",
   "foot_support": "Suporte",
   "foot_privacy": "Política de privacidade",
-  "foot_note": "Um rito para reflexão e entretenimento. Não é um dispositivo médico nem uma previsão do futuro.",
+  "foot_note": "Não substitui o conselho de um médico, advogado ou consultor financeiro.",
   "foot_langs": "Esta página em:",
   "s_near": "Nada para “{q}”. Você quis dizer:",
   "s_none": "Ainda não há nada para “{q}”. Os sonhos mais procurados:",
@@ -329,7 +338,10 @@
   "st_msg_as": "O app está nos últimos testes e em breve chega à App Store.",
   "st_ok": "Entendi",
   "st_tm": "Google Play e o logotipo do Google Play são marcas da Google LLC. Apple e o logotipo da Apple são marcas comerciais da Apple Inc., registradas nos EUA e em outros países e regiões. App Store é uma marca de serviço da Apple Inc.",
-  "sub_name": "Oráculo do Egito"
+  "sub_name": "Oráculo do Egito",
+  "cta_get": "Baixar grátis",
+  "free_line": "Grátis. Sem conta e sem anúncios.",
+  "as_tag": "Em breve"
  },
  "de": {
   "lang_name": "Deutsch",
@@ -361,7 +373,7 @@
   "r2_p": "Zu Liebe, Familie, Arbeit, Geld, deinem Weg oder dir selbst. Frag im Stillen. Die Antwort kommt als Bild mit Zeichen, Frist und Rat, und der Priester deutet es für dich.",
   "r3_alt": "Das Traumbuch der Pharaonen",
   "r3_h": "Das Traumbuch der Pharaonen",
-  "r3_p": "Zweihundert ägyptische Träume, einige direkt aus einem Papyrus, der um 1275 v. Chr. geschrieben wurde, und 789 weitere aus dem klassischen Traumbuch von Gustavus Miller. War ein Traum schlecht, mach es wie die Ägypter: Zeichne ein Schutzzeichen in den Sand, damit der Traum keine Macht über dich hat.",
+  "r3_p": "Zweihundert ägyptische Träume, einige direkt aus einem Papyrus, der um 1220 v. Chr. geschrieben wurde, und 789 weitere aus dem klassischen Traumbuch von Gustavus Miller. War ein Traum schlecht, mach es wie die Ägypter: Zeichne ein Schutzzeichen in den Sand, damit der Traum keine Macht über dich hat.",
   "r4_alt": "Der Kalender der Priester mit guten und schlechten Tagen",
   "r4_h": "Gute und schlechte Tage",
   "r4_p": "Jeder Tag des ägyptischen Jahres: gut, schlecht oder gemischt am Morgen, am Mittag und am Abend, und was der Papyrus rät.",
@@ -400,7 +412,7 @@
   "foot_dreams": "Traumbuch",
   "foot_support": "Support",
   "foot_privacy": "Datenschutzerklärung",
-  "foot_note": "Ein Ritus zum Nachdenken und zur Unterhaltung. Kein Medizinprodukt und keine Vorhersage der Zukunft.",
+  "foot_note": "Ersetzt nicht den Rat eines Arztes, Anwalts oder Finanzberaters.",
   "foot_langs": "Diese Seite auf:",
   "s_near": "Nichts zu „{q}“. Meintest du:",
   "s_none": "Zu „{q}“ gibt es noch nichts. Oft gesuchte Träume:",
@@ -412,7 +424,10 @@
   "st_msg_as": "Die App ist in den letzten Tests und erscheint bald im App Store.",
   "st_ok": "Verstanden",
   "st_tm": "Google Play und das Google Play-Logo sind Marken von Google LLC. Apple und das Apple Logo sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc.",
-  "sub_name": "Orakel Ägyptens"
+  "sub_name": "Orakel Ägyptens",
+  "cta_get": "Kostenlos laden",
+  "free_line": "Kostenlos. Ohne Konto, ohne Werbung.",
+  "as_tag": "Bald"
  },
  "fr": {
   "lang_name": "Français",
@@ -444,7 +459,7 @@
   "r2_p": "Sur l’amour, la famille, le travail, l’argent, ton chemin ou toi-même. Pose la question en silence. La réponse vient sous forme d’image avec un signe, un délai et un conseil, et le prêtre l’interprète pour toi.",
   "r3_alt": "La clé des songes des pharaons",
   "r3_h": "La clé des songes des pharaons",
-  "r3_p": "Deux cents rêves égyptiens, dont certains tirés directement d’un papyrus écrit vers 1275 av. J.-C., et 789 autres issus de la célèbre clé des songes de Gustavus Miller. Si un rêve était néfaste, fais comme les Égyptiens : trace un signe protecteur dans le sable, pour que le rêve n’ait aucun pouvoir sur toi.",
+  "r3_p": "Deux cents rêves égyptiens, dont certains tirés directement d’un papyrus écrit vers 1220 av. J.-C., et 789 autres issus de la célèbre clé des songes de Gustavus Miller. Si un rêve était néfaste, fais comme les Égyptiens : trace un signe protecteur dans le sable, pour que le rêve n’ait aucun pouvoir sur toi.",
   "r4_alt": "Le calendrier des prêtres avec les jours fastes et néfastes",
   "r4_h": "Jours fastes et néfastes",
   "r4_p": "Chaque jour de l’année égyptienne : faste, néfaste ou mêlé le matin, à midi et le soir, et ce que conseille le papyrus.",
@@ -483,7 +498,7 @@
   "foot_dreams": "Clé des songes",
   "foot_support": "Assistance",
   "foot_privacy": "Politique de confidentialité",
-  "foot_note": "Un rite pour la réflexion et le divertissement. Ni un dispositif médical, ni une prédiction de l’avenir.",
+  "foot_note": "Ne remplace pas l’avis d’un médecin, d’un avocat ou d’un conseiller financier.",
   "foot_langs": "Cette page en :",
   "s_near": "Rien pour « {q} ». Tu voulais peut-être dire :",
   "s_none": "Rien pour « {q} » pour l’instant. Les rêves les plus cherchés :",
@@ -495,7 +510,10 @@
   "st_msg_as": "L’app est en dernière phase de test et sera très bientôt sur l’App Store.",
   "st_ok": "Compris",
   "st_tm": "Google Play et le logo Google Play sont des marques de Google LLC. Apple et le logo Apple sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.",
-  "sub_name": "Oracle d’Égypte"
+  "sub_name": "Oracle d’Égypte",
+  "cta_get": "Télécharger gratuitement",
+  "free_line": "Gratuit. Sans compte, sans publicité.",
+  "as_tag": "Bientôt"
  },
  "it": {
   "lang_name": "Italiano",
@@ -527,7 +545,7 @@
   "r2_p": "Sull’amore, la famiglia, il lavoro, il denaro, il tuo cammino o te stesso. Chiedi in silenzio. La risposta arriva come un’immagine con un segno, un tempo e un consiglio, e il sacerdote la interpreta per te.",
   "r3_alt": "Il libro dei sogni dei faraoni",
   "r3_h": "Il libro dei sogni dei faraoni",
-  "r3_p": "Duecento sogni egizi, alcuni presi direttamente da un papiro scritto intorno al 1275 a.C., e altri 789 dal classico libro dei sogni di Gustavus Miller. Se un sogno era infausto, fai come gli Egizi: traccia nella sabbia un segno protettivo, perché il sogno non abbia potere su di te.",
+  "r3_p": "Duecento sogni egizi, alcuni presi direttamente da un papiro scritto intorno al 1220 a.C., e altri 789 dal classico libro dei sogni di Gustavus Miller. Se un sogno era infausto, fai come gli Egizi: traccia nella sabbia un segno protettivo, perché il sogno non abbia potere su di te.",
   "r4_alt": "Il calendario dei sacerdoti con i giorni fausti e infausti",
   "r4_h": "Giorni fausti e infausti",
   "r4_p": "Ogni giorno dell’anno egizio: fausto, infausto o misto al mattino, a mezzogiorno e alla sera, e che cosa consiglia il papiro.",
@@ -566,7 +584,7 @@
   "foot_dreams": "Libro dei sogni",
   "foot_support": "Assistenza",
   "foot_privacy": "Informativa sulla privacy",
-  "foot_note": "Un rito per la riflessione e l’intrattenimento. Non è un dispositivo medico né una previsione del futuro.",
+  "foot_note": "Non sostituisce il consiglio di un medico, di un avvocato o di un consulente finanziario.",
   "foot_langs": "Questa pagina in:",
   "s_near": "Niente per «{q}». Forse cercavi:",
   "s_none": "Ancora niente per «{q}». I sogni più cercati:",
@@ -578,7 +596,10 @@
   "st_msg_as": "L’app è nelle ultime prove e arriverà presto su App Store.",
   "st_ok": "Ho capito",
   "st_tm": "Google Play e il logo Google Play sono marchi di Google LLC. Apple e il logo Apple sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e aree geografiche. App Store è un marchio di servizi di Apple Inc.",
-  "sub_name": "Oracolo d’Egitto"
+  "sub_name": "Oracolo d’Egitto",
+  "cta_get": "Scarica gratis",
+  "free_line": "Gratis. Senza account e senza pubblicità.",
+  "as_tag": "Presto"
  },
  "tr": {
   "lang_name": "Türkçe",
@@ -610,7 +631,7 @@
   "r2_p": "Aşk, aile, iş, para, yolun ya da kendin hakkında. Sessizce sor. Cevap bir işaret, bir süre ve bir öğütle birlikte bir resim olarak gelir; rahip onu senin için yorumlar.",
   "r3_alt": "Firavunların rüya kitabı",
   "r3_h": "Firavunların rüya kitabı",
-  "r3_p": "İki yüz Mısır rüyası, bir kısmı doğrudan MÖ 1275 civarında yazılmış bir papirüsten, ve Gustavus Miller’ın klasik rüya kitabından 789 rüya daha. Rüya kötüyse Mısırlılar gibi yap: rüyanın sana gücü yetmesin diye kuma koruyucu bir işaret çiz.",
+  "r3_p": "İki yüz Mısır rüyası, bir kısmı doğrudan MÖ 1220 civarında yazılmış bir papirüsten, ve Gustavus Miller’ın klasik rüya kitabından 789 rüya daha. Rüya kötüyse Mısırlılar gibi yap: rüyanın sana gücü yetmesin diye kuma koruyucu bir işaret çiz.",
   "r4_alt": "Rahiplerin iyi ve kötü günler takvimi",
   "r4_h": "İyi ve kötü günler",
   "r4_p": "Mısır yılının her günü: sabah, öğle ve akşam iyi mi, kötü mü, karışık mı, ve papirüs ne öğütlüyor.",
@@ -649,7 +670,7 @@
   "foot_dreams": "Rüya kitabı",
   "foot_support": "Destek",
   "foot_privacy": "Gizlilik Politikası",
-  "foot_note": "Düşünmek ve eğlenmek için bir ayin. Tıbbi bir araç değildir, geleceği de önceden söylemez.",
+  "foot_note": "Doktor, avukat veya mali danışman tavsiyesinin yerini tutmaz.",
   "foot_langs": "Bu sayfa şu dillerde:",
   "s_near": "“{q}” için bir şey yok. Bunu mu demek istedin:",
   "s_none": "“{q}” için henüz bir şey yok. En çok aranan rüyalar:",
@@ -661,7 +682,10 @@
   "st_msg_as": "Uygulama son testlerden geçiyor ve çok yakında App Store’da olacak.",
   "st_ok": "Anladım",
   "st_tm": "Google Play ve Google Play logosu, Google LLC’nin ticari markalarıdır. Apple ve Apple logosu, Apple Inc.’in ABD’de ve diğer ülke ve bölgelerde tescilli ticari markalarıdır. App Store, Apple Inc.’in hizmet markasıdır.",
-  "sub_name": "Mısır Kâhini"
+  "sub_name": "Mısır Kâhini",
+  "cta_get": "Ücretsiz indir",
+  "free_line": "Ücretsiz. Hesap yok, reklam yok.",
+  "as_tag": "Yakında"
  },
  "ja": {
   "lang_name": "日本語",
@@ -693,7 +717,7 @@
   "r2_p": "恋愛、家族、仕事、お金、進む道、あるいは自分自身について。心の中で静かに尋ねてください。答えは、しるし・時期・助言をそなえた絵として届き、神官があなたのために読み解きます。",
   "r3_alt": "ファラオの夢占い",
   "r3_h": "ファラオの夢占い",
-  "r3_p": "エジプトの夢が二百。その一部は紀元前1275年ごろに書かれたパピルスからそのまま採ったものです。さらにグスタフス・ミラーの古典的な夢占いから789の夢。悪い夢だったら、エジプト人のように砂で守りのしるしを描きましょう。夢があなたに力を及ぼさないように。",
+  "r3_p": "エジプトの夢が二百。その一部は紀元前1220年ごろに書かれたパピルスからそのまま採ったものです。さらにグスタフス・ミラーの古典的な夢占いから789の夢。悪い夢だったら、エジプト人のように砂で守りのしるしを描きましょう。夢があなたに力を及ぼさないように。",
   "r4_alt": "神官たちのよい日・悪い日の暦",
   "r4_h": "よい日と悪い日",
   "r4_p": "エジプト暦の毎日について、朝・昼・夕それぞれがよいか悪いかその両方か、そしてパピルスの助言を伝えます。",
@@ -732,7 +756,7 @@
   "foot_dreams": "夢占い",
   "foot_support": "サポート",
   "foot_privacy": "プライバシーポリシー",
-  "foot_note": "思索と娯楽のための儀式です。医療機器ではなく、未来の予言でもありません。",
+  "foot_note": "医師・弁護士・ファイナンシャルアドバイザーの助言の代わりにはなりません。",
   "foot_langs": "このページの他の言語：",
   "s_near": "「{q}」は見つかりませんでした。もしかして：",
   "s_none": "「{q}」はまだありません。よく調べられている夢：",
@@ -744,6 +768,9 @@
   "st_msg_as": "アプリは最終テスト中です。まもなく App Store で公開します。",
   "st_ok": "わかりました",
   "st_tm": "Google Play および Google Play ロゴは Google LLC の商標です。Apple および Apple ロゴは、米国およびその他の国や地域で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。",
-  "sub_name": "エジプトのオラクル"
+  "sub_name": "エジプトのオラクル",
+  "cta_get": "無料でダウンロード",
+  "free_line": "無料。アカウント不要、広告なし。",
+  "as_tag": "近日公開"
  }
 }
