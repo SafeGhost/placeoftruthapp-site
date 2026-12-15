@@ -45,6 +45,18 @@ SRC_OWN = dict(
     ja='Place of Truthの夢の書より。エジプトの夢のパピルス、チェスター・ビーティーIIIにならって書かれています。')
 MEANS = dict(en='What the priest says', ru='Что говорит жрец', es='Lo que dice el sacerdote', pt='O que diz o sacerdote',
              de='Was der Priester sagt', fr='Ce que dit le prêtre', it='Cosa dice il sacerdote', tr='Rahip ne diyor', ja='神官のことば')
+TEASE = dict(en='The priest will explain this dream in the Place of Truth app. Free.',
+             ru='Жрец объяснит этот сон в приложении Place of Truth. Бесплатно.',
+             es='El sacerdote te explicará este sueño en la app Place of Truth. Gratis.',
+             pt='O sacerdote vai explicar este sonho no app Place of Truth. Grátis.',
+             de='Der Priester erklärt dir diesen Traum in der App Place of Truth. Kostenlos.',
+             fr='Le prêtre vous expliquera ce rêve dans l’appli Place of Truth. Gratuit.',
+             it='Il sacerdote ti spiegherà questo sogno nell’app Place of Truth. Gratis.',
+             tr='Rahip bu rüyayı Place of Truth uygulamasında açıklayacak. Ücretsiz.',
+             ja='この夢の意味は、Place of Truthアプリで神官が説き明かします。無料です。')
+BAR = dict(en='The whole dream book, free', ru='Весь сонник — бесплатно', es='Todo el libro de los sueños, gratis',
+           pt='Todo o livro dos sonhos, grátis', de='Das ganze Traumbuch, kostenlos', fr='Tout le livre des rêves, gratuit',
+           it='Tutto il libro dei sogni, gratis', tr='Rüya kitabının tamamı ücretsiz', ja='夢の書のすべてが無料')
 ALSO = dict(en='This dream in Miller’s dream book', ru='Этот сон в соннике Миллера', es='Este sueño en el libro de Miller',
             pt='Este sonho no livro de Miller', de='Dieser Traum im Traumbuch von Miller', fr='Ce rêve dans le livre de Miller',
             it='Questo sogno nel libro di Miller', tr='Bu rüya Miller’ın kitabında', ja='ミラーの夢の本でのこの夢')
@@ -100,6 +112,14 @@ def freeapp(lang, n):
             f'<span class="as">{esc(AS_SOON[lang])}</span></div></aside>{B}')
 
 
+C, D = '<!--APPBAR-->', '<!--/APPBAR-->'
+
+
+def appbar(lang):
+    return (f'{C}<a class="appbar" href="{PLAY}"><img src="/assets/icon.png" alt="" width="36" height="36">'
+            f'<span>{esc(BAR[lang])}</span><img class="gpb" src="/assets/stores/gp-{lang}.png" alt="{esc(GP_ALT[lang])}" height="36"></a>{D}')
+
+
 def page(lang, d, t, slug, rel, also):
     ui = UI[lang]
     title = t['title'] if lang != 'tr' else tr_lower(t['title'])
@@ -113,7 +133,7 @@ def page(lang, d, t, slug, rel, also):
     alt += f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{alts["en"]}">'
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
           "mainEntity": [{"@type": "Question", "name": ui['title'].format(t=title),
-                          "acceptedAnswer": {"@type": "Answer", "text": (t['omen'] + ' ' + t.get('gloss', '')).strip()}}]}
+                          "acceptedAnswer": {"@type": "Answer", "text": t['omen']}}]}
     sign = ui['good'] if d.get('good') else ui['bad']
     stamp = f'<p class="stamp">𓂀 {esc(PAP_STAMP[lang])}</p>' if d.get('papyrus') else ''
     rels = ''.join(f'<li><a href="{path_for(lang, s)}">{esc(n)}</a></li>' for s, n in rel)
@@ -136,7 +156,7 @@ def page(lang, d, t, slug, rel, also):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/fonts/fonts.css?v=1">
 <link rel="icon" href="/assets/icon.png" type="image/png">
-<link rel="stylesheet" href="/dreams/dreams.css?v=14">
+<link rel="stylesheet" href="/dreams/dreams.css?v=15">
 <style>.hero{{background-image:url(/assets/pot/{img}-wide.jpg)}}@media (max-width:700px){{.hero{{background-image:url(/assets/pot/{img}-tall.jpg)}}}}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
@@ -150,7 +170,7 @@ def page(lang, d, t, slug, rel, also):
 <p class="omen">{esc(t['omen'])}</p>
 <span class="sign {'good' if d.get('good') else 'bad'}">{esc(sign)}</span>
 </div>
-{('<h2>'+esc(MEANS[lang])+'</h2><ul class="vars"><li>'+esc(t['gloss'])+'</li></ul>') if t.get('gloss') else ''}
+<h2>{esc(MEANS[lang])}</h2><a class="tease" href="{PLAY}"><span class="lock">𓂀</span><span>{esc(TEASE[lang])}</span><img src="/assets/stores/gp-{lang}.png" alt="{esc(GP_ALT[lang])}" height="40" loading="lazy"></a>
 {also_html}
 {('<h2>'+esc(ui['related'])+'</h2><ul class="rel">'+rels+'</ul>') if rels else ''}
 </article>
@@ -172,7 +192,13 @@ def main():
     app = {l: {e['id']: e for e in json.load(open(f'{APP}/dreams_{l}.json', encoding='utf-8'))['entries']} for l in LANGS}
     new = [e for e in app['en'].values() if e['id'] not in merged]
     rows = {l: json.load(open(f'{ROOT}/assets/data/dreams-{l}.json', encoding='utf-8')) for l in LANGS}
-    old_slugs = {r[0] for r in rows['en']}
+    # Miller slugs exactly as build_dreams made them (the search data also holds our Egyptian dreams)
+    mil = [d for d in json.load(open(os.path.expanduser('~/develop/oracle-apps/prototype-pulse-sistrum/tools/miller/merged.json'))) if not d.get('adult')]
+    old_slugs, seen = set(), set()
+    for d in mil:
+        sl = slugify(d['en']['title'])
+        if sl in seen: sl = sl + '-' + d['id'][2:].replace('_', '-')
+        seen.add(sl); old_slugs.add(sl)
     # slug: own word; if Miller already has it, add -egypt; remember the Miller twin
     for e in new:
         s = slugify(e['title'])
@@ -234,9 +260,11 @@ def main():
             if 'index.html' not in fs: continue
             p = os.path.join(dp, 'index.html'); s = open(p, encoding='utf-8').read()
             s = re.sub(re.escape(A) + '.*?' + re.escape(B), '', s, flags=re.S)
+            s = re.sub(re.escape(C) + '.*?' + re.escape(D), '', s, flags=re.S)
+            s = s.replace('</body>', appbar(l) + '\n</body>', 1)
             if dp != base:
                 s = s.replace('</article>', '</article>\n' + freeapp(l, n_total), 1); pages += 1
-            s = s.replace('/dreams/dreams.css?v=13', '/dreams/dreams.css?v=14')
+            s = s.replace('/dreams/dreams.css?v=14', '/dreams/dreams.css?v=15')
             open(p, 'w', encoding='utf-8').write(s)
     # home strings: counts and the live papyrus line
     hs = json.load(open(f'{ROOT}/tools/home_strings.json', encoding='utf-8'))

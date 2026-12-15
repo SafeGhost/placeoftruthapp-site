@@ -84,7 +84,7 @@ def main():
             slug = page_slugs.get(app_en[x['id']]['title'] + ' 𓂀')
             if not slug:
                 raise SystemExit('no page for app dream ' + x['id'])
-            text = ' '.join(y for y in (x.get('dream'), x.get('omen'), x.get('gloss')) if y)
+            text = ' '.join(y for y in (x.get('dream'), x.get('omen')) if y)  # the priest's reading stays in the app
             rows.append([slug, x['title'], text, (x.get('keys', '') + ' ' + x.get('near', '')).strip()])
             names[slug] = x['title']
         json.dump(rows, open(os.path.join(ROOT, f'assets/data/dreams-{lang}.json'), 'w', encoding='utf-8'),
