@@ -101,3 +101,16 @@ main>.dsearch:first-child .search,main>.search{margin-top:6px}
 #results small b{color:var(--gold2);font-weight:600}
 #results a.all{color:var(--gold2);font-style:italic}
 #results .pap{padding:12px 14px;margin:2px 0 6px;border-radius:12px;background:rgba(217,177,92,.12);color:#fff1c8;font-size:17px;line-height:1.4}
+
+/* весь сонник бесплатно в приложении: сразу под толкованием */
+.freeapp{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;margin:30px 0 8px;padding:20px 22px;background:linear-gradient(135deg,#2a1d0e,#15100a);border:1px solid var(--gold);border-radius:18px;box-shadow:0 0 36px rgba(217,177,92,.16)}
+.freeapp .ic{width:64px;height:64px;border-radius:14px;box-shadow:0 0 0 1px rgba(217,177,92,.6)}
+.freeapp h3{margin:0 0 4px;font-family:"Cormorant SC",Georgia,serif;color:var(--gold2);font-size:25px;line-height:1.15}
+.freeapp p{margin:0 0 12px}
+.freeapp .gp{display:inline-block;vertical-align:middle;margin-right:12px}
+.freeapp .gp img{height:52px;width:auto;display:block}
+.freeapp .as{font-size:15px;color:var(--muted);vertical-align:middle}
+.scroll .stamp{margin:0 0 8px;font-size:15px;font-weight:600;letter-spacing:.04em;color:#8a6430}
+.also{margin:18px 0 0}
+.also a{color:var(--gold2)}
+@media (max-width:560px){.freeapp{grid-template-columns:48px 1fr;gap:12px;padding:16px}.freeapp .ic{width:48px;height:48px}}

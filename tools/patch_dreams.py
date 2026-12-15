@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = json.load(open(os.path.join(ROOT, 'tools/home_strings.json'), encoding='utf-8'))
 LANGS = ['en', 'ru', 'es', 'pt', 'de', 'fr', 'it', 'tr', 'ja']
 POPULAR = ['snakes', 'teeth', 'water', 'wedding', 'flying', 'dog']
-VER = '13'
+VER = '14'
 ANOTHER = {
     'en': 'Look up another dream', 'ru': 'Найти другой сон', 'es': 'Busca otro sueño', 'pt': 'Procure outro sonho',
     'de': 'Einen anderen Traum suchen', 'fr': 'Chercher un autre rêve', 'it': 'Cerca un altro sogno',

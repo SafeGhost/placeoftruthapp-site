@@ -12,7 +12,7 @@ APPSTR = os.path.expanduser('~/develop/oracle-apps/android-mac/app-src/app/src/m
 LANGS = ['en', 'ru', 'es', 'pt', 'de', 'fr', 'it', 'tr', 'ja']
 HREFLANG = {'pt': 'pt'}
 POPULAR = ['snakes', 'teeth', 'water', 'wedding', 'flying', 'dog']
-VER = '25'
+VER = '26'
 
 RU_AM = {
     'udjat': ("Уджат", "Его носили все — от детей до фараонов — против болезней и сглаза.",
@@ -33,9 +33,17 @@ def sentences(s, lang):
 def amulets(lang):
     tr = {} if lang == 'ru' else json.load(open(APPSTR.format(lang), encoding='utf-8'))
     t = (lambda s: s) if lang == 'ru' else (lambda s: tr[s])
+    # the app's amulet texts were rewritten later: if a Russian key is gone, keep the note the live home page shows
+    dst = os.path.join(ROOT, 'index.html' if lang == 'en' else f'{lang}/index.html')
+    m = re.search(r'<script id="i18n" type="application/json">(.*?)</script>', open(dst, encoding='utf-8').read(), re.S)
+    live = json.loads(m.group(1).replace('<\\/', '</')).get('notes', {}) if m else {}
     out = {}
     for k, (name, belief, power, idx) in RU_AM.items():
-        out[k] = {'name': t(name), 'note': t(belief) + ' ' + sentences(t(power), lang)[idx]}
+        try:
+            note = t(belief) + ' ' + sentences(t(power), lang)[idx]
+        except KeyError:
+            note = live[k]
+        out[k] = {'name': t(name), 'note': note}
     return out
 
 
@@ -54,7 +62,7 @@ def main():
 
     # slugs exactly as the dream pages use them
     en_index = open(os.path.join(ROOT, 'dreams/index.html'), encoding='utf-8').read()
-    page_slugs = dict((b, a) for a, b in re.findall(r'<a href="/dreams/([a-z0-9-]+)/">([^<]+)</a>', en_index))
+    page_slugs = dict((html.unescape(b), a) for a, b in re.findall(r'<a href="/dreams/([a-z0-9-]+)/">([^<]+)</a>', en_index))
 
     for lang in LANGS:
         prefix = '' if lang == 'en' else '/' + lang
@@ -67,13 +75,21 @@ def main():
             text = ' '.join(x for x in (e.get('dream'), e.get('omen'), e.get('gloss')) if x)
             rows.append([slug, e['title'], text, (e.get('keys', '') + ' ' + e.get('near', '')).strip()])
             names[slug] = e['title']
-        json.dump(rows, open(os.path.join(ROOT, f'assets/data/dreams-{lang}.json'), 'w', encoding='utf-8'),
-                  ensure_ascii=False, separators=(',', ':'))
-        # words of dreams that live only in the app (Egyptian dreams and adult ones): never their texts
+        # Egyptian dreams of the app have their own pages since 2026-12-15 (tools/app_dreams.py, marked 𓂀 in the index)
         app = json.load(open(APP.format(lang), encoding='utf-8'))['entries']
+        app_en = {x['id']: x for x in json.load(open(APP.format('en'), encoding='utf-8'))['entries']}
         site_ids = {d['id'] for d in miller}
         only = [x for x in app if x['id'] not in site_ids]
-        keys = sorted({w for x in only for w in (x.get('keys', '') + ' ' + x['title']).lower().split() if len(w) > 2})
+        for x in only:
+            slug = page_slugs.get(app_en[x['id']]['title'] + ' 𓂀')
+            if not slug:
+                raise SystemExit('no page for app dream ' + x['id'])
+            text = ' '.join(y for y in (x.get('dream'), x.get('omen'), x.get('gloss')) if y)
+            rows.append([slug, x['title'], text, (x.get('keys', '') + ' ' + x.get('near', '')).strip()])
+            names[slug] = x['title']
+        json.dump(rows, open(os.path.join(ROOT, f'assets/data/dreams-{lang}.json'), 'w', encoding='utf-8'),
+                  ensure_ascii=False, separators=(',', ':'))
+        keys = []  # every app dream is on the site now: no 'only in the app' hint
         json.dump(keys, open(os.path.join(ROOT, f'assets/data/app-keys-{lang}.json'), 'w', encoding='utf-8'),
                   ensure_ascii=False, separators=(',', ':'))
 
