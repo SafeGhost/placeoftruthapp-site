@@ -68,28 +68,28 @@ FREE_H = dict(en='The whole dream book is free in the app', ru='Весь сон�
               es='Todo el libro de los sueños, gratis en la app', pt='Todo o livro dos sonhos, grátis no app',
               de='Das ganze Traumbuch kostenlos in der App', fr='Tout le livre des rêves, gratuit dans l’appli',
               it='Tutto il libro dei sogni, gratis nell’app', tr='Rüya kitabının tamamı uygulamada ücretsiz', ja='夢の書のすべてがアプリで無料')
-FREE_P = dict(en='{n} dreams, the Egyptian oracle and the priests’ calendar. Free to download, no account, no ads.',
-              ru='{n} снов, египетский оракул и календарь жрецов. Скачать бесплатно, без аккаунта и без рекламы.',
-              es='{n} sueños, el oráculo egipcio y el calendario de los sacerdotes. Descarga gratis, sin cuenta y sin anuncios.',
-              pt='{n} sonhos, o oráculo egípcio e o calendário dos sacerdotes. Baixe grátis, sem conta e sem anúncios.',
-              de='{n} Träume, das ägyptische Orakel und der Kalender der Priester. Kostenlos laden, ohne Konto und ohne Werbung.',
-              fr='{n} rêves, l’oracle égyptien et le calendrier des prêtres. Téléchargement gratuit, sans compte et sans publicité.',
-              it='{n} sogni, l’oracolo egizio e il calendario dei sacerdoti. Download gratuito, senza account e senza pubblicità.',
-              tr='{n} rüya, Mısır kâhini ve rahiplerin takvimi. Ücretsiz indir; hesap yok, reklam yok.',
-              ja='{n}の夢、エジプトの神託、神官の暦。無料でダウンロード、アカウント不要、広告なし。')
+FREE_P = dict(en='With it come the Egyptian oracle and the priests’ calendar. Free to download, no account, no ads.',
+              ru='Вместе с ним — египетский оракул и календарь жрецов. Скачать бесплатно, без аккаунта и без рекламы.',
+              es='Con él vienen el oráculo egipcio y el calendario de los sacerdotes. Descarga gratis, sin cuenta y sin anuncios.',
+              pt='Com ele vêm o oráculo egípcio e o calendário dos sacerdotes. Baixe grátis, sem conta e sem anúncios.',
+              de='Dazu das ägyptische Orakel und der Kalender der Priester. Kostenlos laden, ohne Konto und ohne Werbung.',
+              fr='Avec lui, l’oracle égyptien et le calendrier des prêtres. Téléchargement gratuit, sans compte et sans publicité.',
+              it='In più, l’oracolo egizio e il calendario dei sacerdoti. Download gratuito, senza account e senza pubblicità.',
+              tr='Yanında Mısır kâhini ve rahiplerin takvimi de var. Ücretsiz indir; hesap yok, reklam yok.',
+              ja='エジプトの神託と神官の暦も入っています。無料でダウンロード、アカウント不要、広告なし。')
 AS_SOON = dict(en='App Store: coming soon', ru='App Store: скоро', es='App Store: muy pronto', pt='App Store: em breve',
                de='App Store: bald', fr='App Store : bientôt', it='App Store: presto', tr='App Store: yakında', ja='App Store：近日公開')
 GP_ALT = dict(en='Get it on Google Play', ru='Доступно в Google Play', es='Disponible en Google Play', pt='Disponível no Google Play',
               de='Jetzt bei Google Play', fr='Disponible sur Google Play', it='Disponibile su Google Play', tr='Google Play’den alın', ja='Google Play で手に入れよう')
-LEAD = dict(en='Find what your dream means. {n} dreams explained in plain words: from the Egyptian dream papyrus and Gustavus Miller’s classic dream book.',
-            ru='Узнай, к чему снится твой сон. {n} снов простыми словами: из египетского сонника на папирусе и классического сонника Густавуса Миллера.',
-            es='Descubre qué significa tu sueño. {n} sueños explicados con palabras sencillas: del papiro egipcio de los sueños y del clásico libro de Gustavus Miller.',
-            pt='Descubra o que seu sonho significa. {n} sonhos explicados em palavras simples: do papiro egípcio dos sonhos e do clássico livro de Gustavus Miller.',
-            de='Finde heraus, was dein Traum bedeutet. {n} Träume in einfachen Worten: aus dem ägyptischen Traumpapyrus und dem klassischen Traumbuch von Gustavus Miller.',
-            fr='Découvrez ce que signifie votre rêve. {n} rêves expliqués simplement : d’après le papyrus égyptien des rêves et le célèbre livre de Gustavus Miller.',
-            it='Scopri cosa significa il tuo sogno. {n} sogni spiegati con parole semplici: dal papiro egizio dei sogni e dal classico libro di Gustavus Miller.',
-            tr='Rüyanın ne anlama geldiğini öğren. {n} rüya sade bir dille: Mısır rüya papirüsünden ve Gustavus Miller’ın klasik kitabından.',
-            ja='あなたの夢の意味を調べましょう。エジプトの夢のパピルスとグスタフス・ミラーの古典的な夢の本から、{n}の夢をやさしい言葉で解説します。')
+LEAD = dict(en='Find what your dream means. Dreams explained in plain words: from the Egyptian dream papyrus and Gustavus Miller’s classic dream book.',
+            ru='Узнай, к чему снится твой сон. Толкования простыми словами: из египетского сонника на папирусе и классического сонника Густавуса Миллера.',
+            es='Descubre qué significa tu sueño. Sueños explicados con palabras sencillas: del papiro egipcio de los sueños y del clásico libro de Gustavus Miller.',
+            pt='Descubra o que seu sonho significa. Sonhos explicados em palavras simples: do papiro egípcio dos sonhos e do clássico livro de Gustavus Miller.',
+            de='Finde heraus, was dein Traum bedeutet. Traumdeutung in einfachen Worten: aus dem ägyptischen Traumpapyrus und dem klassischen Traumbuch von Gustavus Miller.',
+            fr='Découvrez ce que signifie votre rêve. Des rêves expliqués simplement : d’après le papyrus égyptien des rêves et le célèbre livre de Gustavus Miller.',
+            it='Scopri cosa significa il tuo sogno. Sogni spiegati con parole semplici: dal papiro egizio dei sogni e dal classico libro di Gustavus Miller.',
+            tr='Rüyanın ne anlama geldiğini öğren. Rüyalar sade bir dille: Mısır rüya papirüsünden ve Gustavus Miller’ın klasik kitabından.',
+            ja='あなたの夢の意味を調べましょう。エジプトの夢のパピルスとグスタフス・ミラーの古典的な夢の本から、夢の意味をやさしい言葉で解説します。')
 S_PAP = dict(en='The pharaohs’ dream book has a dream about this. Read it free in the Place of Truth app on Google Play.',
              ru='Этот сон есть в соннике фараонов. Читай его бесплатно в приложении Place of Truth в Google Play.',
              es='El libro de los sueños de los faraones tiene un sueño sobre esto. Léelo gratis en la app Place of Truth en Google Play.',
@@ -105,9 +105,9 @@ A, B = '<!--FREEAPP-->', '<!--/FREEAPP-->'
 def esc(s): return html.escape(s or '', quote=True)
 
 
-def freeapp(lang, n):
+def freeapp(lang):
     return (f'{A}<aside class="freeapp"><img class="ic" src="/assets/icon.png" alt="" width="64" height="64" loading="lazy">'
-            f'<div><h3>{esc(FREE_H[lang])}</h3><p>{esc(FREE_P[lang].format(n=n))}</p>'
+            f'<div><h3>{esc(FREE_H[lang])}</h3><p>{esc(FREE_P[lang])}</p>'
             f'<a class="gp" href="{PLAY}"><img src="/assets/stores/gp-{lang}.png" alt="{esc(GP_ALT[lang])}" height="52" loading="lazy"></a>'
             f'<span class="as">{esc(AS_SOON[lang])}</span></div></aside>{B}')
 
@@ -241,7 +241,7 @@ def main():
                       for e in new if e['category'] == cat]
             items.sort(key=lambda x: re.search(r'>([^<]*)</a>', x).group(1).lower())
             s = s[:i + len(h2)] + ''.join(items) + s[j:]
-        s = re.sub(r'(<p class="lead">)[^<]*', lambda m: m.group(1) + esc(LEAD[l].format(n=n_total)), s, count=1)
+        s = re.sub(r'(<p class="lead">)[^<]*', lambda m: m.group(1) + esc(LEAD[l]), s, count=1)
         open(ip, 'w', encoding='utf-8').write(s)
     # Miller twins: link to the Egyptian version
     for l in LANGS:
@@ -263,14 +263,12 @@ def main():
             s = re.sub(re.escape(C) + '.*?' + re.escape(D), '', s, flags=re.S)
             s = s.replace('</body>', appbar(l) + '\n</body>', 1)
             if dp != base:
-                s = s.replace('</article>', '</article>\n' + freeapp(l, n_total), 1); pages += 1
+                s = s.replace('</article>', '</article>\n' + freeapp(l), 1); pages += 1
             s = s.replace('/dreams/dreams.css?v=14', '/dreams/dreams.css?v=15')
             open(p, 'w', encoding='utf-8').write(s)
-    # home strings: counts and the live papyrus line
+    # home strings: the live papyrus line. The number of dreams is stated nowhere (Konstantin, 2026-12-25).
     hs = json.load(open(f'{ROOT}/tools/home_strings.json', encoding='utf-8'))
     for l in LANGS:
-        for k in ('s_all', 'dr_p'):
-            hs[l][k] = re.sub(r'\d{3,4}', str(n_total), hs[l][k])
         hs[l]['s_pap'] = S_PAP[l]
     json.dump(hs, open(f'{ROOT}/tools/home_strings.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # sitemap: add new urls once
