@@ -154,3 +154,14 @@
   var pre = new URLSearchParams(location.search).get("q");
   if (pre) { q.value = pre; load(render); }
 })();
+// on an iPhone the bar at the bottom leads to the App Store
+(function () {
+  if (!/iPhone|iPod/.test(navigator.userAgent)) return;
+  document.querySelectorAll("a.appbar").forEach(function (a) {
+    var i = a.querySelector(".gpb"), m = i && i.getAttribute("src").match(/gp-(\w+)\.png/);
+    if (!m) return;
+    a.href = "https://apps.apple.com/app/id6853196478";
+    i.src = "/assets/stores/as-" + m[1] + ".svg";
+    i.alt = "App Store";
+  });
+})();

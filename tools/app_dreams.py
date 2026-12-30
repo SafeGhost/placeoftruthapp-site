@@ -77,8 +77,9 @@ FREE_P = dict(en='With it come the Egyptian oracle and the priests’ calendar. 
               it='In più, l’oracolo egizio e il calendario dei sacerdoti. Download gratuito, senza account e senza pubblicità.',
               tr='Yanında Mısır kâhini ve rahiplerin takvimi de var. Ücretsiz indir; hesap yok, reklam yok.',
               ja='エジプトの神託と神官の暦も入っています。無料でダウンロード、アカウント不要、広告なし。')
-AS_SOON = dict(en='App Store: coming soon', ru='App Store: скоро', es='App Store: muy pronto', pt='App Store: em breve',
-               de='App Store: bald', fr='App Store : bientôt', it='App Store: presto', tr='App Store: yakında', ja='App Store：近日公開')
+APPLE = 'https://apps.apple.com/app/id6853196478'
+AS_ALT = dict(en='Download on the App Store', ru='Загрузить в App Store', es='Descargar en App Store', pt='Baixar na App Store',
+              de='Laden im App Store', fr='Télécharger dans l’App Store', it='Scarica su App Store', tr='App Store’dan indir', ja='App Storeからダウンロード')
 GP_ALT = dict(en='Get it on Google Play', ru='Доступно в Google Play', es='Disponible en Google Play', pt='Disponível no Google Play',
               de='Jetzt bei Google Play', fr='Disponible sur Google Play', it='Disponibile su Google Play', tr='Google Play’den alın', ja='Google Play で手に入れよう')
 LEAD = dict(en='Find what your dream means. Dreams explained in plain words: from the Egyptian dream papyrus and Gustavus Miller’s classic dream book.',
@@ -109,7 +110,7 @@ def freeapp(lang):
     return (f'{A}<aside class="freeapp"><img class="ic" src="/assets/icon.png" alt="" width="64" height="64" loading="lazy">'
             f'<div><h3>{esc(FREE_H[lang])}</h3><p>{esc(FREE_P[lang])}</p>'
             f'<a class="gp" href="{PLAY}"><img src="/assets/stores/gp-{lang}.png" alt="{esc(GP_ALT[lang])}" height="52" loading="lazy"></a>'
-            f'<span class="as">{esc(AS_SOON[lang])}</span></div></aside>{B}')
+            f'<a class="as" href="{APPLE}"><img src="/assets/stores/as-{lang}.svg" alt="{esc(AS_ALT[lang])}" height="40" loading="lazy"></a></div></aside>{B}')
 
 
 C, D = '<!--APPBAR-->', '<!--/APPBAR-->'
@@ -156,7 +157,7 @@ def page(lang, d, t, slug, rel, also):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/fonts/fonts.css?v=1">
 <link rel="icon" href="/assets/icon.png" type="image/png">
-<link rel="stylesheet" href="/dreams/dreams.css?v=15">
+<link rel="stylesheet" href="/dreams/dreams.css?v=16">
 <style>.hero{{background-image:url(/assets/pot/{img}-wide.jpg)}}@media (max-width:700px){{.hero{{background-image:url(/assets/pot/{img}-tall.jpg)}}}}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
@@ -264,7 +265,7 @@ def main():
             s = s.replace('</body>', appbar(l) + '\n</body>', 1)
             if dp != base:
                 s = s.replace('</article>', '</article>\n' + freeapp(l), 1); pages += 1
-            s = s.replace('/dreams/dreams.css?v=14', '/dreams/dreams.css?v=15')
+            s = s.replace('/dreams/dreams.css?v=15', '/dreams/dreams.css?v=16')
             open(p, 'w', encoding='utf-8').write(s)
     # home strings: the live papyrus line. The number of dreams is stated nowhere (Konstantin, 2026-12-25).
     hs = json.load(open(f'{ROOT}/tools/home_strings.json', encoding='utf-8'))
