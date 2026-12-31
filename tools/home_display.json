@@ -1,0 +1,355 @@
+{
+  "en": {
+    "amulets": {
+      "udjat": {
+        "name": "Eye of Horus",
+        "note": "Everyone wore it, from children to pharaohs, against illness and the evil eye. It was put on children and taken on journeys, and painted on the bows of boats so that the boat could \"see\" its way."
+      },
+      "scarab": {
+        "name": "Scarab",
+        "note": "Almost every Egyptian wore a scarab, for renewal and good luck. It was worn in rings and on a cord, and used to seal letters and jars."
+      },
+      "ankh": {
+        "name": "Ankh",
+        "note": "The ankh was woven into jewellery and carved on objects so that life would not run dry. For the Egyptians it was the sign of the breath the gods give: on temple walls the gods hold the ankh to the pharaoh's face."
+      }
+    },
+    "title": "Place of Truth: Egyptian Oracle, Dream Book and Good Days",
+    "og_desc": "The Oracle’s vision of your day, the pharaohs’ dream book and the priests’ calendar of good days.",
+    "lead": "The temple of the pharaohs’ craftsmen is open again. Ask the Oracle about your day, read your dreams and learn which days are good.",
+    "watch": "Watch the film",
+    "expand": "Enlarge",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "r1_alt": "The sanctuary with a sacred fire and five blue buttons",
+    "r2_alt": "Choosing a question for the Oracle about a hidden talent",
+    "r3_alt": "A large cat in the moonlight and a dream reading on papyrus",
+    "r4_alt": "The priests’ calendar. A good day from morning to evening",
+    "r5_alt": "The Two Roads spread with cards and scales",
+    "diary": "My diary",
+    "diary_alt": "A diary entry with the vision of the day and a black cat",
+    "film_alt": "Oracle Cards. Three phones with the Place of Truth app",
+    "main_label": "Navigation",
+    "footer_label": "Links",
+    "gesture": "Select a screen for a closer look",
+    "full_p": "The priest’s reading of every vision, the whole Chronicle, all spreads and every lesson. Monthly, yearly or one payment for good. Prices are shown in the app store before you pay.",
+    "s_pap": "The pharaohs’ dream book has a dream about this. Read it free in the Place of Truth app.",
+    "sound": "Sound on",
+    "pause": "Pause",
+    "resume": "Resume"
+  },
+  "ru": {
+    "amulets": {
+      "udjat": {
+        "name": "Око Гора",
+        "note": "Его носили все — от детей до фараонов — против болезней и сглаза. Его надевали детям и брали в дорогу, его рисовали на носу лодок, чтобы лодка «видела» путь."
+      },
+      "scarab": {
+        "name": "Скарабей",
+        "note": "Скарабея носили почти все египтяне — ради обновления и удачи. Верили, что он, как Хепри, выкатывающий солнце, помогает начать заново."
+      },
+      "ankh": {
+        "name": "Анх",
+        "note": "Анх вплетали в украшения и вырезали на вещах, чтобы жизнь не иссякала. Для египтян это был знак дыхания, которое дают боги: на стенах храмов боги подносят анх к лицу фараона."
+      }
+    },
+    "watch": "Смотреть ролик",
+    "expand": "Увеличить",
+    "close": "Закрыть",
+    "prev": "Назад",
+    "next": "Вперёд",
+    "r1_alt": "Святилище с огнём и пятью синими кнопками",
+    "r2_alt": "Выбор вопроса Оракулу о скрытом таланте",
+    "r3_alt": "Большая кошка в лунном свете и толкование сна на папирусе",
+    "r4_alt": "Календарь жрецов. Добрый день с утра до вечера",
+    "r5_alt": "Расклад «Две дороги» с картами и весами",
+    "diary": "Мой дневник",
+    "diary_alt": "Запись в дневнике с видением дня и чёрной кошкой",
+    "film_alt": "Place of Truth на экранах телефонов",
+    "main_label": "Навигация",
+    "footer_label": "Ссылки",
+    "gesture": "Нажми на экран, чтобы увеличить",
+    "full_p": "Толкование жреца к каждому видению, вся Летопись, все расклады и все уроки. Помесячно, на год или один платёж навсегда. Цены видны в магазине приложений до оплаты.",
+    "s_pap": "Этот сон есть в соннике фараонов. Читай его бесплатно в приложении Place of Truth.",
+    "sound": "Включить звук",
+    "pause": "Пауза",
+    "resume": "Продолжить"
+  },
+  "es": {
+    "amulets": {
+      "udjat": {
+        "name": "Ojo de Horus",
+        "note": "Lo llevaban todos, desde los niños hasta los faraones, contra la enfermedad y el mal de ojo. Se lo ponían a los niños y lo llevaban de viaje, y lo pintaban en la proa de las barcas para que la barca «viera» el camino."
+      },
+      "scarab": {
+        "name": "Escarabajo",
+        "note": "Casi todos los egipcios llevaban un escarabajo, para renovarse y tener suerte. Se creía que, como Jepri, que hace rodar el sol, ayuda a empezar de nuevo."
+      },
+      "ankh": {
+        "name": "Anj",
+        "note": "El anj se tejía en las joyas y se tallaba en los objetos para que la vida no se agotara. Para los egipcios era el signo del aliento que dan los dioses: en los muros de los templos, los dioses acercan el anj al rostro del faraón."
+      }
+    },
+    "watch": "Ver el video",
+    "gesture": "Selecciona una imagen para ampliarla",
+    "expand": "Ampliar",
+    "close": "Cerrar",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "diary": "Mi diario",
+    "main_label": "Navegación",
+    "footer_label": "Enlaces",
+    "s_pap": "Este sueño aparece en el libro de los sueños de los faraones. Léelo gratis en la app Place of Truth.",
+    "r1_alt": "Santuario con fuego y cinco botones azules",
+    "r2_alt": "Pregunta al Oráculo sobre un talento oculto",
+    "r3_alt": "Un gato grande a la luz de la luna y la interpretación de un sueño en papiro",
+    "r4_alt": "Calendario de los sacerdotes. Un día favorable de la mañana a la noche",
+    "r5_alt": "Tirada «Dos caminos» con cartas y una balanza",
+    "diary_alt": "Mi diario. Visión del día con un gato negro",
+    "full_p": "La lectura del sacerdote de cada visión, toda la Crónica, todas las tiradas y todas las lecciones. Mensual, anual o un pago único para siempre. Los precios se muestran en la tienda de aplicaciones antes de pagar.",
+    "title": "Place of Truth: oráculo egipcio, libro de los sueños y días favorables",
+    "og_desc": "La visión del Oráculo para tu día, el libro de los sueños de los faraones y el calendario de días favorables de los sacerdotes.",
+    "lead": "El templo de los artesanos de los faraones vuelve a abrir. Pregunta al Oráculo por tu día, descubre qué significan tus sueños y qué días son favorables.",
+    "sound": "Activar sonido",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "film_alt": "Cartas del Oráculo. Tres teléfonos con la app Place of Truth"
+  },
+  "pt": {
+    "amulets": {
+      "udjat": {
+        "name": "Olho de Hórus",
+        "note": "Todos o usavam, das crianças aos faraós, contra a doença e o mau-olhado. Colocavam-no nas crianças e levavam-no em viagens, e o pintavam na proa dos barcos para que o barco “visse” o caminho."
+      },
+      "scarab": {
+        "name": "Escaravelho",
+        "note": "Quase todos os egípcios usavam um escaravelho, pela renovação e pela sorte. Acreditava-se que, como Khepri, que faz rolar o sol, ajuda a recomeçar."
+      },
+      "ankh": {
+        "name": "Ankh",
+        "note": "O ankh era tecido nas joias e gravado nos objetos para que a vida não se esgotasse. Para os egípcios era o sinal do sopro que os deuses dão: nas paredes dos templos, os deuses levam o ankh ao rosto do faraó."
+      }
+    },
+    "watch": "Assistir ao vídeo",
+    "gesture": "Selecione uma imagem para ampliá-la",
+    "expand": "Ampliar",
+    "close": "Fechar",
+    "prev": "Anterior",
+    "next": "Próxima",
+    "diary": "Meu diário",
+    "main_label": "Navegação",
+    "footer_label": "Links",
+    "s_pap": "Este sonho está no livro dos sonhos dos faraós. Leia de graça no app Place of Truth.",
+    "r1_alt": "Santuário com fogo e cinco botões azuis",
+    "r2_alt": "Pergunta ao Oráculo sobre um talento oculto",
+    "r3_alt": "Um gato grande ao luar e a interpretação de um sonho em papiro",
+    "r4_alt": "Calendário dos sacerdotes. Um dia favorável da manhã à noite",
+    "r5_alt": "Tiragem “Dois caminhos” com cartas e uma balança",
+    "diary_alt": "Meu diário. Visão do dia com um gato preto",
+    "full_p": "A leitura do sacerdote de cada visão, toda a Crônica, todas as tiragens e todas as lições. Mensal, anual ou um pagamento único para sempre. Os preços aparecem na loja de aplicativos antes do pagamento.",
+    "title": "Place of Truth: oráculo egípcio, livro dos sonhos e dias favoráveis",
+    "og_desc": "A visão do Oráculo para o seu dia, o livro dos sonhos dos faraós e o calendário de dias favoráveis dos sacerdotes.",
+    "lead": "O templo dos artesãos dos faraós está aberto de novo. Pergunte ao Oráculo sobre o seu dia, descubra o que significam seus sonhos e quais dias são favoráveis.",
+    "sound": "Ativar som",
+    "pause": "Pausar",
+    "resume": "Continuar",
+    "film_alt": "Place of Truth nas telas de celulares"
+  },
+  "de": {
+    "amulets": {
+      "udjat": {
+        "name": "Horusauge",
+        "note": "Alle trugen es, von Kindern bis zu Pharaonen, gegen Krankheit und den bösen Blick. Man legte es Kindern an, nahm es auf Reisen mit und malte es auf den Bug von Booten, damit das Boot seinen Weg „sah“."
+      },
+      "scarab": {
+        "name": "Skarabäus",
+        "note": "Fast alle Ägypter trugen einen Skarabäus, für Erneuerung und Glück. Man glaubte, er helfe wie Chepri, der die Sonne hervorrollt, neu anzufangen."
+      },
+      "ankh": {
+        "name": "Anch",
+        "note": "Das Anch wurde in Schmuck eingearbeitet und in Gegenstände geschnitzt, damit das Leben nicht versiegt. Für die Ägypter war es das Zeichen des Atems, den die Götter schenken: Auf Tempelwänden halten die Götter das Anch an das Gesicht des Pharaos."
+      }
+    },
+    "watch": "Video ansehen",
+    "gesture": "Bild zum Vergrößern auswählen",
+    "expand": "Vergrößern",
+    "close": "Schließen",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "diary": "Mein Tagebuch",
+    "main_label": "Navigation",
+    "footer_label": "Links",
+    "s_pap": "Dieser Traum steht im Traumbuch der Pharaonen. Lies ihn kostenlos in der App Place of Truth.",
+    "r1_alt": "Heiligtum mit Feuer und fünf blauen Schaltflächen",
+    "r2_alt": "Frage nach einer verborgenen Gabe",
+    "r3_alt": "Eine große Katze im Mondlicht und eine Traumdeutung auf Papyrus",
+    "r4_alt": "Kalender der Priester. Ein guter Tag von morgens bis abends",
+    "r5_alt": "Legung „Zwei Wege“ mit Karten und einer Waage",
+    "diary_alt": "Mein Tagebuch. Vision des Tages mit einer schwarzen Katze",
+    "full_p": "Die Deutung des Priesters zu jeder Vision, die ganze Chronik, alle Legungen und alle Lektionen. Monatlich, jährlich oder eine einmalige Zahlung für immer. Die Preise siehst du vor dem Kauf im jeweiligen Store.",
+    "title": "Place of Truth: Ägyptisches Orakel, Traumbuch und günstige Tage",
+    "og_desc": "Die Vision des Orakels für deinen Tag, das Traumbuch der Pharaonen und der Kalender der Priester mit günstigen Tagen.",
+    "lead": "Der Tempel der Handwerker der Pharaonen ist wieder geöffnet. Frag das Orakel nach deinem Tag, deute deine Träume und erfahre, welche Tage günstig sind.",
+    "sound": "Ton an",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "film_alt": "Place of Truth auf Smartphone-Bildschirmen"
+  },
+  "fr": {
+    "amulets": {
+      "udjat": {
+        "name": "Œil d’Horus",
+        "note": "Tout le monde le portait, des enfants aux pharaons, contre la maladie et le mauvais œil. On le mettait aux enfants, on l’emportait en voyage et on le peignait à la proue des barques pour qu’elles « voient » leur chemin."
+      },
+      "scarab": {
+        "name": "Scarabée",
+        "note": "Presque tous les Égyptiens portaient un scarabée, pour le renouveau et la chance. On croyait que, comme Khépri qui fait rouler le soleil, il aide à recommencer."
+      },
+      "ankh": {
+        "name": "Ânkh",
+        "note": "On tissait l’ânkh dans les bijoux et on le gravait sur les objets pour que la vie ne tarisse pas. Pour les Égyptiens, c’était le signe du souffle que donnent les dieux : sur les murs des temples, les dieux approchent l’ânkh du visage du pharaon."
+      }
+    },
+    "watch": "Voir la vidéo",
+    "gesture": "Sélectionne une image pour l’agrandir",
+    "expand": "Agrandir",
+    "close": "Fermer",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "diary": "Mon journal",
+    "main_label": "Navigation",
+    "footer_label": "Liens",
+    "s_pap": "Ce rêve figure dans la clé des songes des pharaons. Lis-le gratuitement dans l’application Place of Truth.",
+    "r1_alt": "Sanctuaire avec un feu et cinq boutons bleus",
+    "r2_alt": "Question à l’Oracle sur un talent caché",
+    "r3_alt": "Un grand chat au clair de lune et l’interprétation du rêve sur papyrus",
+    "r4_alt": "Calendrier des prêtres. Une journée faste du matin au soir",
+    "r5_alt": "Tirage « Deux chemins » avec des cartes et une balance",
+    "diary_alt": "Mon journal. Vision du jour avec un chat noir",
+    "full_p": "La lecture du prêtre pour chaque vision, toute la Chronique, tous les tirages et toutes les leçons. Au mois, à l’année ou en un seul paiement pour toujours. Les prix s’affichent dans la boutique d’applications avant le paiement.",
+    "title": "Place of Truth : oracle égyptien, clé des songes et jours favorables",
+    "lead": "Le temple des artisans des pharaons rouvre ses portes. Interroge l’Oracle sur ta journée, découvre le sens de tes rêves et les jours favorables.",
+    "sound": "Activer le son",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "film_alt": "Cartes de l’Oracle. Trois téléphones avec l’application Place of Truth"
+  },
+  "it": {
+    "amulets": {
+      "udjat": {
+        "name": "Occhio di Horus",
+        "note": "Lo portavano tutti, dai bambini ai faraoni, contro le malattie e il malocchio. Lo si metteva ai bambini, lo si portava in viaggio e lo si dipingeva sulla prua delle barche perché la barca «vedesse» la via."
+      },
+      "scarab": {
+        "name": "Scarabeo",
+        "note": "Quasi tutti gli egizi portavano uno scarabeo, per il rinnovamento e la fortuna. Si credeva che, come Khepri che fa rotolare il sole, aiutasse a ricominciare."
+      },
+      "ankh": {
+        "name": "Ankh",
+        "note": "L’ankh veniva intrecciato nei gioielli e inciso sugli oggetti, perché la vita non si esaurisse. Per gli egizi era il segno del soffio che danno gli dèi: sulle pareti dei templi gli dèi accostano l’ankh al volto del faraone."
+      }
+    },
+    "watch": "Guarda il video",
+    "gesture": "Seleziona un’immagine per ingrandirla",
+    "expand": "Ingrandisci",
+    "close": "Chiudi",
+    "prev": "Indietro",
+    "next": "Avanti",
+    "diary": "Il mio diario",
+    "main_label": "Navigazione",
+    "footer_label": "Collegamenti",
+    "s_pap": "Questo sogno è nel libro dei sogni dei faraoni. Leggilo gratis nell’app Place of Truth.",
+    "r1_alt": "Santuario con il fuoco e cinque pulsanti blu",
+    "r2_alt": "Domanda all’Oracolo su un talento nascosto",
+    "r3_alt": "Un grande gatto al chiaro di luna e l’interpretazione del sogno su papiro",
+    "r4_alt": "Calendario dei sacerdoti. Una giornata fausta dal mattino alla sera",
+    "r5_alt": "Stesa «Due strade» con carte e bilancia",
+    "diary_alt": "Il mio diario. Visione del giorno con un gatto nero",
+    "full_p": "La lettura del sacerdote per ogni visione, tutta la Cronaca, tutte le stese e tutte le lezioni. Mensile, annuale o un unico pagamento per sempre. I prezzi sono indicati nello store prima di pagare.",
+    "title": "Place of Truth: oracolo egizio, libro dei sogni e giorni favorevoli",
+    "og_desc": "La visione dell’Oracolo per la tua giornata, il libro dei sogni dei faraoni e il calendario dei giorni favorevoli dei sacerdoti.",
+    "lead": "Il tempio degli artigiani dei faraoni è di nuovo aperto. Chiedi all’Oracolo della tua giornata, scopri il significato dei tuoi sogni e quali giorni sono favorevoli.",
+    "sound": "Attiva audio",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "film_alt": "Place of Truth sugli schermi dei telefoni"
+  },
+  "tr": {
+    "amulets": {
+      "udjat": {
+        "name": "Horus’un Gözü",
+        "note": "Çocuklardan firavunlara herkes onu hastalığa ve nazara karşı takardı. Çocuklara takılır, yolculuğa götürülür, tekne yolunu “görsün” diye teknelerin pruvasına çizilirdi."
+      },
+      "scarab": {
+        "name": "Skarabe",
+        "note": "Mısırlıların neredeyse hepsi yenilenme ve şans için skarabe takardı. Güneşi yuvarlayan Khepri gibi, yeniden başlamaya yardım ettiğine inanılırdı."
+      },
+      "ankh": {
+        "name": "Ankh",
+        "note": "Hayat tükenmesin diye ankh takılara işlenir, eşyalara kazınırdı. Mısırlılar için tanrıların verdiği nefesin işaretiydi: tapınak duvarlarında tanrılar ankh’ı firavunun yüzüne tutar."
+      }
+    },
+    "watch": "Videoyu izle",
+    "gesture": "Büyütmek için bir görsel seç",
+    "expand": "Büyüt",
+    "close": "Kapat",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "diary": "Günlüğüm",
+    "main_label": "Gezinme",
+    "footer_label": "Bağlantılar",
+    "s_pap": "Bu rüya firavunların rüya kitabında yer alıyor. Place of Truth uygulamasında ücretsiz okuyabilirsin.",
+    "r1_alt": "Ateş ve beş mavi düğmenin yer aldığı Mabet",
+    "r2_alt": "Gizli bir yetenek hakkında Kâhin’e sorulan soru",
+    "r3_alt": "Ay ışığında büyük bir kedi ve papirüs üzerinde rüya yorumu",
+    "r4_alt": "Rahiplerin Takvimi. Sabahtan akşama kadar iyi bir gün",
+    "r5_alt": "Kartlar ve teraziyle İki Yol açılımı",
+    "diary_alt": "Günlüğüm. Siyah bir kediyle günün görüsü",
+    "full_p": "Her kehanet için rahibin yorumu, Vakayiname’nin tamamı, bütün açılımlar ve bütün dersler. Aylık, yıllık ya da bir kez ödeyip sonsuza dek. Ödeme yapmadan önce fiyatları uygulama mağazasında görebilirsin.",
+    "title": "Place of Truth: Mısır kâhini, rüya tabirleri ve iyi günler",
+    "og_desc": "Kâhin’in günün için kehaneti, firavunların rüya tabirleri ve rahiplerin iyi günler takvimi.",
+    "lead": "Firavunların ustalarının tapınağı yeniden açıldı. Kâhin’e gününü sor, rüyalarının anlamını öğren ve hangi günlerin iyi olduğunu gör.",
+    "sound": "Sesi aç",
+    "pause": "Duraklat",
+    "resume": "Devam et",
+    "film_alt": "Telefon ekranlarında Place of Truth"
+  },
+  "ja": {
+    "amulets": {
+      "udjat": {
+        "name": "ホルスの目",
+        "note": "子どもからファラオまで、誰もが病と邪視から身を守るために身につけました。 子どもに身につけさせ、旅に持っていき、舟が道を「見る」ように舳先にも描きました。"
+      },
+      "scarab": {
+        "name": "スカラベ",
+        "note": "ほとんどすべてのエジプト人が、再生と幸運のためにスカラベを身につけました。 指輪にしたり紐に通したりして身につけ、手紙や壺の封印にも使われました。"
+      },
+      "ankh": {
+        "name": "アンク",
+        "note": "命が尽きないよう、アンクは装身具に組みこまれ、道具に刻まれました。 神殿の壁では、神々がアンクをファラオの顔に差し出しています。"
+      }
+    },
+    "watch": "動画を見る",
+    "gesture": "画像を選んで拡大",
+    "expand": "拡大",
+    "close": "閉じる",
+    "prev": "前へ",
+    "next": "次へ",
+    "diary": "わたしの日記",
+    "main_label": "ナビゲーション",
+    "footer_label": "リンク",
+    "s_pap": "この夢はファラオの夢占いに収録されています。Place of Truthアプリで無料で読めます。",
+    "r1_alt": "炎と5つの青いボタンがある聖所",
+    "r2_alt": "隠れた力についての問いを選ぶ画面",
+    "r3_alt": "月明かりの下の大きな猫とパピルスに記された夢の解釈",
+    "r4_alt": "神官の暦。朝から晩までよい日",
+    "r5_alt": "カードと天秤を使った「二つの道」の展開",
+    "diary_alt": "わたしの日記。今日の幻視と黒猫",
+    "full_p": "すべてのビジョンへの神官の解き明かし、年代記の全章、すべてのスプレッドとすべてのレッスン。月額、年額、または一回の支払いでずっと。価格はお支払い前にアプリストアで確認できます。",
+    "sound": "音声をオン",
+    "pause": "一時停止",
+    "resume": "再生を再開",
+    "film_alt": "スマートフォンに表示されたPlace of Truthの画面"
+  }
+}

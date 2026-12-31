@@ -32,6 +32,20 @@ from collections import Counter
 print(Counter(w[1] for w in warn))
 for w in warn[:15]: print('WARN', w)
 
+# In a stand-alone site copy, compare each search index against its local pages.
+if '--site-only' in sys.argv:
+    failures = []
+    for lang in ('en', 'ru', 'es', 'pt', 'de', 'fr', 'it', 'tr', 'ja'):
+        folder = os.path.join(ROOT, '' if lang == 'en' else lang, 'dreams')
+        with open(os.path.join(ROOT, 'assets', 'data', 'dreams-' + lang + '.json'), encoding='utf-8') as src:
+            rows = json.load(src)
+        slugs = {row[0] for row in rows}
+        pages_here = {f for f in os.listdir(folder) if os.path.isfile(os.path.join(folder, f, 'index.html'))}
+        if len(slugs) != len(rows) or slugs != pages_here:
+            failures.append((lang, len(rows), len(pages_here), sorted(slugs ^ pages_here)[:5]))
+    print('local search vs pages:', failures or 'OK', '(app content not accessed)')
+    sys.exit(1 if bad or failures else 0)
+
 # Rule (Konstantin, 2026-12-15): the site never offers more than the app.
 # Every dream on the site must exist in the app's dream book, in every language.
 import json as _j

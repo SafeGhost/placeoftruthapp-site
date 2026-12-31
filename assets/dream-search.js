@@ -33,6 +33,10 @@
     return t.length >= 7 ? t.slice(0, -1) : t;
   }
   function words(s) {
+    // On the home page, match both eau and l’eau, acqua and l’acqua.
+    if (cfg.home && (lang === "fr" || lang === "it")) {
+      s = s.replace(/(^|[^\p{L}])[ld]['’](?=\p{L})/giu, "$1");
+    }
     return norm(s).split(/[^\p{L}\p{N}']+/u).filter(function (w) { return w && w.length > 1 && !stop[w]; });
   }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
